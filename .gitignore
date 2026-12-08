@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+
+# 运行期产生的数据，不要提交
+history.json
+history.backup.json
+server.log
+*.log
+
+# 本地临时截图
+*.png
+run_test.py
