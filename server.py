@@ -754,7 +754,7 @@ def main():
     print("  -" * 0 + "-" * 60)
     print("  回显   /get_test   /post_test")
     print("  历史   /history    /history.json")
-    print("  上限   保留 %d 条 · 单条 %s（超限忽略并返回 413）"
+    print("  上限   保留 %d 条 · 单条 %s · 超限忽略并返回 413"
           % (MAX_HISTORY, limit_label(MAX_BODY)))
     print("  已载入历史 %d 条" % len(_history))
     print("=" * 62)
